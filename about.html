@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>About Us - Ecommerce Website</title>
+    <link rel="stylesheet" href="style.css" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" />
+    <style>
+        /* Optional: enhance your gallery style for this example */
+        .about-banner img {
+            width: 100%;
+            max-height: 320px;
+            object-fit: cover;
+            border-radius: 12px;
+            margin-top: 20px;
+        }
+
+        #about-gallery {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 24px;
+            margin: 32px 0;
+        }
+
+        #about-gallery img {
+            width: 210px;
+            border-radius: 12px;
+            box-shadow: 0 4px 18px rgba(0, 0, 0, .09);
+            background: #fff;
+            padding: 6px;
+        }
+    </style>
+</head>
+
+<body>
+    <!-- Header section with logo -->
+    <section id="header">
+        <a href="index.html"><img src="img/logo.png" class="logo" alt="Logo" /></a>
+        <div>
+            <ul id="navbar">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="shop.html">Shop</a></li>
+                <li><a href="blog.html">Blog</a></li>
+                <li><a class="active" href="about.html">About</a></li>
+                <li><a href="contact.html">Contact</a></li>
+                <li><a href="cart.html"><i class="fas fa-shopping-bag"></i></a></li>
+            </ul>
+        </div>
+    </section>
+
+    <!-- Banner image -->
+    <div class="about-banner">
+        <img src="img/about/banner.png" alt="About Banner">
+    </div>
+
+    <!-- About section -->
+    <section id="about" class="section-p1">
+        <h2>About Us</h2>
+        <p>
+            We are a modern e-commerce company focused on providing the best fashion products at amazing prices.
+            Our goal is to make shopping fun and easy for everyone!
+        </p>
+        <p>
+            Follow us for the latest collections and offers. Thank you for shopping with us!
+        </p>
+    </section>
+
+    <!-- Gallery/grid of about images -->
+    <section id="about-gallery" class="section-p1">
+        <img src="img/about/a1.png" alt="About 1">
+        <img src="img/about/a2.jpg" alt="About 2">
+        <img src="img/about/a3.png" alt="About 3">
+        <img src="img/about/a4.png" alt="About 4">
+        <img src="img/about/a5.jpg" alt="About 5">
+        <img src="img/about/a6.jpg" alt="About 6">
+    </section>
+
+    <!-- Footer section with logo -->
+    <footer class="section-p1">
+        <div class="col">
+            <img class="logo" src="img/logo.png" alt="Logo">
+            <h4>Contact</h4>
+            <p><strong>Address:</strong> 562 Wellington Road, San Francisco</p>
+            <p><strong>Phone:</strong> +01 2222 365</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>

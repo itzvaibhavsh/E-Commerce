@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Cart - Ecommerce Website</title>
+    <link rel="stylesheet" href="style.css" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" />
+    <style>
+        table.cart-table {
+            width: 100%;
+            background: #f8f8f8;
+            border-radius: 10px;
+            margin-top: 32px;
+            border-collapse: separate;
+            border-spacing: 0;
+        }
+
+        table.cart-table th,
+        table.cart-table td {
+            padding: 14px 12px;
+            font-size: 1.05rem;
+            text-align: center;
+            border-bottom: 1px solid #eaeaea;
+        }
+
+        table.cart-table img {
+            width: 65px;
+            height: 65px;
+            object-fit: cover;
+            border-radius: 10px;
+        }
+
+        @media(max-width:700px) {
+
+            table.cart-table th,
+            table.cart-table td {
+                font-size: .9rem;
+                padding: 10px 4px;
+            }
+
+            table.cart-table img {
+                width: 38px;
+                height: 38px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <section id="header">
+        <a href="index.html"><img src="img/logo.png" class="logo" alt="Logo" /></a>
+        <div>
+            <ul id="navbar">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="shop.html">Shop</a></li>
+                <li><a href="blog.html">Blog</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="contact.html">Contact</a></li>
+                <li><a class="active" href="cart.html"><i class="fas fa-shopping-bag"></i></a></li>
+            </ul>
+        </div>
+    </section>
+
+    <section class="section-p1">
+        <h2>Your Shopping Cart</h2>
+        <table class="cart-table">
+            <tr>
+                <th>Product</th>
+                <th>Name</th>
+                <th>Price</th>
+                <th>Quantity</th>
+                <th>Subtotal</th>
+            </tr>
+            <tr>
+                <td><img src="img/products/n1.jpg" alt="Urban T-Shirt"></td>
+                <td>Urban T-Shirt</td>
+                <td>$49</td>
+                <td>1</td>
+                <td>$49</td>
+            </tr>
+            <tr>
+                <td><img src="img/products/f7.jpg" alt="Classic Hooded Jacket"></td>
+                <td>Classic Hooded Jacket</td>
+                <td>$65</td>
+                <td>2</td>
+                <td>$130</td>
+            </tr>
+            <tr>
+                <td><img src="img/products/n2.jpg" alt="Summit Sneakers"></td>
+                <td>Summit Sneakers</td>
+                <td>$89</td>
+                <td>1</td>
+                <td>$89</td>
+            </tr>
+            <tr>
+                <td><img src="img/products/n3.jpg" alt="Denim Jeans"></td>
+                <td>Denim Jeans</td>
+                <td>$58</td>
+                <td>1</td>
+                <td>$58</td>
+            </tr>
+            <tr>
+                <td><img src="img/products/f1.jpg" alt="Product f1"></td>
+                <td>Classic Tee</td>
+                <td>$42</td>
+                <td>1</td>
+                <td>$42</td>
+            </tr>
+            <tr>
+                <td><img src="img/products/f2.jpg" alt="Product f2"></td>
+                <td>Modern Polo</td>
+                <td>$54</td>
+                <td>2</td>
+                <td>$108</td>
+            </tr>
+            <tr>
+                <td><img src="img/products/f3.jpg" alt="Product f3"></td>
+                <td>Summer Cap</td>
+                <td>$29</td>
+                <td>1</td>
+                <td>$29</td>
+            </tr>
+        </table>
+    </section>
+
+    <footer class="section-p1">
+        <div class="col">
+            <img class="logo" src="img/logo.png" alt="Logo">
+            <h4>Contact</h4>
+            <p><strong>Address:</strong> 562 Wellington Road, San Francisco</p>
+            <p><strong>Phone:</strong> +01 2222 365</p>
+        </div>
+    </footer>
+    <script src="script.js"></script>
+</body>
+
+</html>

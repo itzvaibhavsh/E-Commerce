@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Contact - Ecommerce Website</title>
+    <link rel="stylesheet" href="style.css" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" />
+    <style>
+        .contact-banner img {
+            width: 100%;
+            max-height: 250px;
+            object-fit: cover;
+            border-radius: 12px;
+            margin-top: 20px;
+            margin-bottom: 30px;
+        }
+
+        #contact-content {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 40px;
+            justify-content: center;
+            align-items: flex-start;
+        }
+
+        #contact-content .contact-form {
+            flex: 1;
+            min-width: 280px;
+            max-width: 400px;
+            background: #f8f8f8;
+            padding: 32px 20px;
+            border-radius: 12px;
+            box-shadow: 0 4px 16px rgba(0, 0, 0, 0.06);
+        }
+
+        #contact-content .contact-imgs {
+            flex: 1;
+            min-width: 220px;
+            display: flex;
+            flex-direction: column;
+            gap: 16px;
+            align-items: center;
+            justify-content: flex-start;
+        }
+
+        #contact-content .contact-imgs img {
+            width: 200px;
+            border-radius: 10px;
+            background: #fff;
+            padding: 7px;
+            box-shadow: 0 2px 10px rgba(0, 0, 0, .06);
+        }
+
+        @media(max-width:900px) {
+            #contact-content {
+                flex-direction: column;
+                align-items: center;
+            }
+
+            #contact-content .contact-imgs {
+                flex-direction: row;
+                flex-wrap: wrap;
+            }
+
+            #contact-content .contact-imgs img {
+                width: 130px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <section id="header">
+        <a href="index.html"><img src="img/logo.png" class="logo" alt="Logo" /></a>
+        <div>
+            <ul id="navbar">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="shop.html">Shop</a></li>
+                <li><a href="blog.html">Blog</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a class="active" href="contact.html">Contact</a></li>
+                <li><a href="cart.html"><i class="fas fa-shopping-bag"></i></a></li>
+            </ul>
+        </div>
+    </section>
+
+    <!-- Contact banner (using the about page banner) -->
+    <div class="contact-banner">
+        <img src="img/about/banner.png" alt="Contact Banner">
+    </div>
+
+    <section class="section-p1">
+        <h2>Contact Us</h2>
+        <div id="contact-content">
+            <!-- Contact Form -->
+            <div class="contact-form">
+                <form>
+                    <input type="text" placeholder="Your Name" required><br><br>
+                    <input type="email" placeholder="Your Email" required><br><br>
+                    <textarea placeholder="Your Message" rows="4" style="width:94%;"></textarea><br><br>
+                    <button class="normal" type="submit">Send Message</button>
+                </form>
+            </div>
+            <!-- Contact Images (using only images that exist) -->
+            <div class="contact-imgs">
+                <img src="img/about/a3.png" alt="Support Illustration">
+                <img src="img/about/a6.jpg" alt="Service Illustration">
+                <!-- You may add more images from a1.jpg–a6.jpg as desired -->
+            </div>
+        </div>
+    </section>
+
+    <footer class="section-p1">
+        <div class="col">
+            <img class="logo" src="img/logo.png" alt="Logo">
+            <h4>Contact</h4>
+            <p><strong>Address:</strong> 562 Wellington Road, San Francisco</p>
+            <p><strong>Phone:</strong> +01 2222 365</p>
+        </div>
+    </footer>
+    <script src="script.js"></script>
+</body>
+
+</html>

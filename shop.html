@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Shop - Ecommerce Website</title>
+    <link rel="stylesheet" href="style.css" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" />
+    <style>
+        .shop-banner {
+            width: 100%;
+            max-height: 300px;
+            object-fit: cover;
+            border-radius: 14px;
+            box-shadow: 0 2px 10px rgba(0, 0, 0, 0.07);
+            margin: 30px 0 36px 0;
+        }
+
+        .product-grid {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 30px;
+            justify-content: center;
+            margin-bottom: 40px;
+        }
+
+        .pro {
+            width: 240px;
+            background: #f8f8f8;
+            border-radius: 14px;
+            padding: 18px 14px;
+            box-shadow: 0 2px 12px rgba(0, 0, 0, 0.07);
+            margin-bottom: 18px;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+        }
+
+        .pro img {
+            width: 100%;
+            max-width: 200px;
+            height: 210px;
+            object-fit: cover;
+            border-radius: 10px;
+        }
+
+        .pro .des {
+            text-align: left;
+            margin-top: 12px;
+            width: 100%;
+        }
+
+        .pro .des span {
+            font-size: 13px;
+            color: #888;
+        }
+
+        .pro .des h5 {
+            font-size: 1.02rem;
+            margin: 7px 0;
+            color: #222;
+        }
+
+        .pro .star {
+            color: #fac241;
+            font-size: 13px;
+            margin-bottom: 7px;
+        }
+
+        .pro .des h4 {
+            font-size: 1.1rem;
+            color: #088178;
+            margin: 3px 0 0 0;
+        }
+
+        .pro .cart {
+            color: #088178;
+            background: #e8f6ea;
+            border-radius: 50%;
+            padding: 7px;
+            font-size: 1.2rem;
+            margin-top: 10px;
+        }
+    </style>
+</head>
+
+<body>
+    <section id="header">
+        <a href="index.html">
+            <img src="img/logo.png" class="logo" alt="Logo" />
+        </a>
+        <div>
+            <ul id="navbar">
+                <li><a href="index.html">Home</a></li>
+                <li><a class="active" href="shop.html">Shop</a></li>
+                <li><a href="blog.html">Blog</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="contact.html">Contact</a></li>
+                <li><a href="cart.html"><i class="fas fa-shopping-bag"></i></a></li>
+            </ul>
+        </div>
+    </section>
+
+    <!-- Shop Banner (using about/banner.jpg for demonstration) -->
+    <img class="shop-banner" src="img/about/banner.png" alt="Shop Banner">
+
+    <section class="section-p1">
+        <h2>Our Products</h2>
+        <div class="product-grid">
+            <div class="pro">
+                <img src="img/products/f1.jpg" alt="Product 1">
+                <div class="des">
+                    <span>Brand</span>
+                    <h5>Premium Tee</h5>
+                    <div class="star">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                    </div>
+                    <h4>$49</h4>
+                </div>
+                <a href="#"><i class="fas fa-shopping-cart cart"></i></a>
+            </div>
+            <div class="pro">
+                <img src="img/products/f2.jpg" alt="Product 2">
+                <div class="des">
+                    <span>Brand</span>
+                    <h5>Classic Polo</h5>
+                    <div class="star">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                    </div>
+                    <h4>$55</h4>
+                </div>
+                <a href="#"><i class="fas fa-shopping-cart cart"></i></a>
+            </div>
+            <div class="pro">
+                <img src="img/products/f3.jpg" alt="Product 3">
+                <div class="des">
+                    <span>Brand</span>
+                    <h5>Denim Jacket</h5>
+                    <div class="star">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                    </div>
+                    <h4>$89</h4>
+                </div>
+                <a href="#"><i class="fas fa-shopping-cart cart"></i></a>
+            </div>
+            <div class="pro">
+                <img src="img/products/n1.jpg" alt="Product 4">
+                <div class="des">
+                    <span>Brand</span>
+                    <h5>Summer Cap</h5>
+                    <div class="star">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                    </div>
+                    <h4>$29</h4>
+                </div>
+                <a href="#"><i class="fas fa-shopping-cart cart"></i></a>
+            </div>
+            <div class="pro">
+                <img src="img/products/n2.jpg" alt="Product 5">
+                <div class="des">
+                    <span>Brand</span>
+                    <h5>Designer Sweatshirt</h5>
+                    <div class="star">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                    </div>
+                    <h4>$67</h4>
+                </div>
+                <a href="#"><i class="fas fa-shopping-cart cart"></i></a>
+            </div>
+            <div class="pro">
+                <img src="img/products/n3.jpg" alt="Product 6">
+                <div class="des">
+                    <span>Brand</span>
+                    <h5>Smart Watch</h5>
+                    <div class="star">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                    </div>
+                    <h4>$120</h4>
+                </div>
+                <a href="#"><i class="fas fa-shopping-cart cart"></i></a>
+            </div>
+            <!-- Add more products here as needed (n4.jpg, f4.jpg, etc) -->
+        </div>
+    </section>
+
+    <footer class="section-p1">
+        <div class="col">
+            <img class="logo" src="img/logo.png" alt="Logo">
+            <h4>Contact</h4>
+            <p><strong>Address:</strong> 562 Wellington Road, San Francisco</p>
+            <p><strong>Phone:</strong> +01 2222 365</p>
+        </div>
+    </footer>
+    <script src="script.js"></script>
+</body>
+
+</html>
